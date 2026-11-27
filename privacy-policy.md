@@ -5,7 +5,7 @@ permalink: /privacy-policy
 
 # emojo Privacy Policy
 
-Last updated: November 6, 2026
+Last updated: November 27, 2026
 
 emojo is an emoji quiz game made by GAM Dynamics ("we", "us"). This policy explains
 what information the emojo app collects, why, and the choices you have. If you have
@@ -39,9 +39,17 @@ app version, and an approximate location (country or region) derived from your I
 address. These records are linked to your account ID so we can tie a crash or a bug to
 the account it happened on.
 
-**What we don't collect.** We don't use the advertising identifier, we don't show ads,
-we don't track you across other companies' apps or websites, and we don't sell your
-personal information.
+**Optional video ads.** You can choose to watch a short video ad to earn bonus coins.
+Videos only play when you tap to watch one. They're served by Google AdMob, which
+receives your IP address, device model, operating system and app information to deliver
+the ad, count views and prevent fraud. We only request non-personalized ads, rated for
+general audiences. If you're in the European Economic Area, the UK or Switzerland, we
+ask for your consent first, and you can change your choice anytime under "Ad privacy
+choices" in Settings.
+
+**What we don't collect.** We don't use the advertising identifier, we don't show
+personalized ads, we don't track you across other companies' apps or websites, and we
+don't sell your personal information.
 
 ## How we use it
 
@@ -70,6 +78,9 @@ We use Google Firebase (Authentication, Cloud Firestore, Analytics, Crashlytics 
 Performance Monitoring) to run the game. Game data is stored on Google Cloud servers in
 Singapore. Google processes this data on our behalf under its own terms and privacy
 policy: https://firebase.google.com/support/privacy
+
+Optional video ads are served by Google AdMob. How Google uses information from apps
+that use its services: https://policies.google.com/technologies/partner-sites
 
 ## How long we keep it
 
