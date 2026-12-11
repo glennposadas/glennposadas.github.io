@@ -1,0 +1,42 @@
+<link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/img/favicon-64.png' | relative_url }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<style>
+  .app-header { display: flex; align-items: center; gap: 16px; margin: 8px 0 16px; }
+  .app-header img { width: 96px; height: 96px; border-radius: 22%; flex-shrink: 0; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+  .app-header h1 { margin: 0; padding: 0; border: 0; font-size: 2.5em; line-height: 1.1; }
+  .app-header p { margin: 4px 0 0; color: #57606a; }
+
+  .appstore-btn {
+    display: inline-flex; flex-direction: column; justify-content: center;
+    height: 48px; box-sizing: border-box; padding: 0 20px;
+    background: #000; color: #fff !important; border-radius: 10px;
+    text-decoration: none !important; line-height: 1.1; white-space: nowrap;
+  }
+  .appstore-btn:hover, .appstore-btn:focus { background: #222; }
+  .appstore-btn:focus-visible { outline: 3px solid #0969da; outline-offset: 2px; }
+  .appstore-btn small { font-size: 11px; letter-spacing: .02em; }
+  .appstore-btn strong { font-size: 19px; font-weight: 600; }
+
+  .store-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .soon-badge {
+    display: inline-flex; flex-direction: column; justify-content: center;
+    height: 48px; box-sizing: border-box; padding: 0 20px;
+    background: #f6f8fa; color: #57606a; border: 1px dashed #8c959f; border-radius: 10px;
+    line-height: 1.1; white-space: nowrap; cursor: default; user-select: none;
+  }
+  .soon-badge small { font-size: 11px; letter-spacing: .02em; }
+  .soon-badge strong { font-size: 19px; font-weight: 600; }
+
+  .screens {
+    list-style: none; padding: 0 !important; margin: 16px 0;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
+  }
+  .screens li { margin: 0 !important; }
+  .screens img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  @media (max-width: 767px) {
+    .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .app-header img { width: 72px; height: 72px; }
+    .app-header h1 { font-size: 2em; }
+  }
+  .markdown-body img { max-width: 100%; }
+</style>
