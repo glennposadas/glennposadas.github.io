@@ -12,17 +12,23 @@ title: GAM Dynamics
 
 The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis.
 
-<p>
+<p class="store-row">
   <a class="appstore-btn" href="https://apps.apple.com/app/id1513741549" aria-label="Download emojo on the App Store">
     <small>Download on the</small>
     <strong>App Store</strong>
   </a>
+  <span class="soon-badge">
+    <small>Coming soon</small>
+    <strong>on Android</strong>
+  </span>
 </p>
 
 ## What's new in 1.2.0
 
 - **emojo now speaks 11 languages.** Alongside English, the app is now in Spanish, Portuguese, Russian, Japanese, Chinese (Traditional and Simplified), German, French, Korean and Italian. The puzzles themselves stay in English.
 - **Easier for everyone to play.** Better VoiceOver support, support for larger text sizes and better contrast.
+- **New Appearance setting.** Pick Light, Dark or Automatic to follow your iPhone.
+- **A tidier coins card.** The "earn more" coins card is back to its neat, centered look.
 
 ## How it works
 
