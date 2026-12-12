@@ -17,11 +17,12 @@ The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis
     <small>Download on the</small>
     <strong>App Store</strong>
   </a>
-  <span class="soon-badge">
-    <small>Coming soon</small>
-    <strong>on Android</strong>
-  </span>
+  <a class="appstore-btn" href="https://github.com/glennposadas/glennposadas.github.io/releases/download/emojo-android-1.2.0/emojo-1.2.0-android.apk" type="application/vnd.android.package-archive" aria-describedby="apk-note">
+    <small>Download for</small>
+    <strong>Android (APK)</strong>
+  </a>
 </p>
+<p class="apk-note" id="apk-note">Early access before Google Play. Android 8.0+. Allow installs from your browser when asked.<br>Google Play coming soon.</p>
 
 ## What's new in 1.2.0
 
