@@ -17,7 +17,7 @@ The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis
     <small>Download on the</small>
     <strong>App Store</strong>
   </a>
-  <a class="appstore-btn" href="https://github.com/glennposadas/glennposadas.github.io/releases/download/emojo-android-1.2.0/emojo-1.2.0-android.apk" type="application/vnd.android.package-archive" aria-describedby="apk-note">
+  <a class="appstore-btn" href="https://github.com/glennposadas/glennposadas.github.io/releases/latest/download/emojo-android.apk" type="application/vnd.android.package-archive" aria-describedby="apk-note">
     <small>Download for</small>
     <strong>Android (APK)</strong>
   </a>
