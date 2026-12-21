@@ -32,4 +32,17 @@
     .app-header h1 { font-size: 2em; }
   }
   .markdown-body img { max-width: 100%; }
+
+  .top-players[hidden] { display: none; }
+  .top-players ol { list-style: none; padding: 0 !important; margin: 12px 0 0; max-width: 480px; border: 1px solid #d0d7de; border-radius: 12px; overflow: hidden; }
+  .top-players li { display: flex; align-items: center; gap: 12px; margin: 0 !important; padding: 10px 14px; }
+  .top-players li + li { border-top: 1px solid #d8dee4; }
+  .top-players .tp-note { margin-top: -8px; color: #57606a; }
+  .tp-rank { width: 28px; flex-shrink: 0; text-align: center; font-weight: 600; color: #57606a; }
+  .tp-medal { display: block; width: 26px; height: 26px; margin: 0 auto; }
+  .tp-avatar { width: 36px; height: 36px; flex-shrink: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #d0d7de; }
+  .tp-avatar img { width: 62%; height: auto; margin-top: 6%; }
+  .tp-name { flex: 1; min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tp-flag { width: 20px; height: 20px; margin-left: 6px; vertical-align: -4px; }
+  .tp-solved { flex-shrink: 0; color: #57606a; font-variant-numeric: tabular-nums; }
 </style>

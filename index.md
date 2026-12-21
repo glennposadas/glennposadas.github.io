@@ -38,6 +38,15 @@ The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis
 - **Use hints when you're stuck.** Spend coins to reveal a letter or get a hint, ask a friend for help, or skip the puzzle.
 - **Play with friends.** Compete for the top spot in the rankings.
 
+<section id="top-players" class="top-players" hidden
+  data-project="emojo-live" data-key="AIzaSyDSR3E1PvVwNGWtPopOV_d3JTtNzbE1GyY"
+  data-smile="{{ '/assets/img/emojo-smile.png' | relative_url }}">
+  <h2>Top players</h2>
+  <p class="tp-note">The best emoji minds in the world right now. Think you can beat them?</p>
+  <ol></ol>
+</section>
+<script src="{{ '/assets/js/top-players.js' | relative_url }}" defer></script>
+
 ## Screenshots
 
 <ul class="screens">
