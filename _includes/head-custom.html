@@ -34,6 +34,8 @@
   .markdown-body img { max-width: 100%; }
 
   .top-players[hidden] { display: none; }
+  /* The theme paints a white box behind every image; these are transparent. */
+  .markdown-body .top-players img { background-color: transparent; }
   .top-players ol { list-style: none; padding: 0 !important; margin: 12px 0 0; max-width: 480px; border: 1px solid #d0d7de; border-radius: 12px; overflow: hidden; }
   .top-players li { display: flex; align-items: center; gap: 12px; margin: 0 !important; padding: 10px 14px; }
   .top-players li + li { border-top: 1px solid #d8dee4; }
