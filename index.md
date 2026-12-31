@@ -24,13 +24,6 @@ The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis
 </p>
 <p class="apk-note" id="apk-note">Early access before Google Play. Android 8.0+. Allow installs from your browser when asked.<br>Google Play coming soon.</p>
 
-## What's new in 1.2.0
-
-- **emojo now speaks 11 languages.** Alongside English, the app is now in Spanish, Portuguese, Russian, Japanese, Chinese (Traditional and Simplified), German, French, Korean and Italian. The puzzles themselves stay in English.
-- **Easier for everyone to play.** Better VoiceOver support, support for larger text sizes and better contrast.
-- **New Appearance setting.** Pick Light, Dark or Automatic to follow your iPhone.
-- **A tidier coins card.** The "earn more" coins card is back to its neat, centered look.
-
 ## How it works
 
 - **Choose a category.** Movies, songs, food and drinks, places, sayings and more.
@@ -47,9 +40,15 @@ The ultimate emoji quiz. Guess the movie, show, song or phrase behind the emojis
 </section>
 <script src="{{ '/assets/js/top-players.js' | relative_url }}" defer></script>
 
+## What's new in 1.2.0
+
+- **emojo now speaks 11 languages.** Alongside English, the app is now in Spanish, Portuguese, Russian, Japanese, Chinese (Traditional and Simplified), German, French, Korean and Italian. The puzzles themselves stay in English.
+- **Easier for everyone to play.** Better VoiceOver support, support for larger text sizes and better contrast.
+- **New Appearance setting.** Pick Light, Dark or Automatic to follow your iPhone.
+
 ## Screenshots
 
-<ul class="screens">
+<ul class="screens" tabindex="0" aria-label="Screenshots, scroll sideways for more">
   <li><img src="{{ '/assets/img/screenshot-1.jpg' | relative_url }}" width="460" height="999" loading="lazy" alt="emojo title screen with a big PLAY button. Caption: Can you read emoji?"></li>
   <li><img src="{{ '/assets/img/screenshot-2.jpg' | relative_url }}" width="460" height="999" loading="lazy" alt="A Songs puzzle showing a watermelon and a candy emoji above empty answer boxes and letter tiles. Caption: Tap the tiles. Crack the emoji code."></li>
   <li><img src="{{ '/assets/img/screenshot-3.jpg' | relative_url }}" width="460" height="999" loading="lazy" alt="The puzzle solved as WATERMELON SUGAR with confetti and a Correct, plus 10 coins card. Caption: Nail it, earn coins, watch it pop!"></li>
